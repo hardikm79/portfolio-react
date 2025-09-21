@@ -1,0 +1,62 @@
+.footer {
+  display: flex;
+  margin: 50px 170px;
+  flex-direction: column;
+  gap: 30px;
+}
+.footer-h {
+  height: auto;
+  width: 120px;
+  background-color: #161513;
+}
+.footer-top {
+  justify-content: space-between;
+  display: flex;
+}
+
+.footer-top-right {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+.footer-email-input {
+  background: #32323b;
+  display: flex;
+  padding: 20px 30px;
+  border-radius: 50px;
+  padding-right: 80px;
+  gap: 30px;
+}
+.footer-email-input input {
+  outline: none;
+  font-family: Outfit;
+  font-size: 18px;
+  border: none;
+  background: transparent;
+  color: #a0a0a0;
+}
+.footer-subscribe {
+  font-size: 20px;
+  padding: 22px 50px;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: 0.3s;
+  background: linear-gradient(267deg, #9b0041 -5.09%, #0018b4 106.28%);
+}
+.footer-bottom {
+  justify-content: space-between;
+  font-size: 18px;
+  display: flex;
+}
+.footer-bottom-right {
+  display: flex;
+  gap: 50px;
+  margin-bottom: 50px;
+}
+.footer-email-input:hover {
+  border: 2px solid white;
+}
+.footer-subscribe:hover {
+  transform: scale(1.1);
+  transition: 0.3s;
+}

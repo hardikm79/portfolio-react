@@ -1,0 +1,149 @@
+.contact {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 80px;
+  margin: 80px 170px;
+}
+.contact-title {
+  position: relative;
+}
+.contact-title h1 {
+  padding: 0px 30px;
+  font-size: 80px;
+  font-weight: 600;
+}
+.contact-img {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  z-index: -1;
+  height: 90px;
+  width: 490px;
+}
+.contact-section {
+  display: flex;
+  gap: 150px;
+}
+.contact-left {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.contact-left h1 {
+  font-size: 80px;
+  font-weight: 700;
+  background-clip: text;
+  background: linear-gradient(263deg, #9b0041 80%, #0018b4 100%);
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.contact-left p {
+  max-width: 550px;
+  color: #d8d8d8;
+  font-size: 20px;
+  line-height: 35px;
+}
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  font-size: 22px;
+  color: #d8d8d8;
+}
+.contact-detail {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.contact-right {
+  display: flex;
+  align-items: start;
+  gap: 30px;
+  flex-direction: column;
+}
+.contact-right label {
+  color: #d8d8d8;
+  font-size: 22px;
+  font-weight: 500;
+}
+.contact-right input {
+  font-family: Outfit;
+  font-size: 20px;
+  color: #a0a0a0;
+  background: #32323c;
+  border: none;
+  width: 700px;
+  height: 78px;
+  padding-left: 20px;
+  border-radius: 4px;
+}
+.contact-right textarea {
+  font-family: Outfit;
+  font-size: 20px;
+  color: #a0a0a0;
+  background: #32323c;
+  border: none;
+  width: 650px;
+  height: 78px;
+  padding: 25px;
+  border-radius: 4px;
+}
+.contact-submit {
+  border: none;
+  color: white;
+  border-radius: 50px;
+  background: linear-gradient(267deg, #9b0041 -5.09%, #0018b4 106.28%);
+  cursor: pointer;
+  transition: 0.3s;
+  padding: 20px 60px;
+  font-size: 22px;
+  margin-bottom: 50px;
+}
+.contact-submit:hover {
+  transform: scale(1.1);
+  transition: 0.3s;
+}
+
+.popup {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+  z-index: 9999;
+  animation: fadeInOut 3s ease forwards;
+}
+
+.popup.success {
+  background: #fdc52c; /* yellow */
+}
+
+.popup.error {
+  background: #dc3545; /* red */
+}
+
+/* Smooth fade effect */
+@keyframes fadeInOut {
+  0% {
+    opacity: 0;
+    transform: translateX(-50%) translateY(-20px);
+  }
+  10% {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(-50%) translateY(-20px);
+  }
+}
